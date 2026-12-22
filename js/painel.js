@@ -1,6 +1,6 @@
 import { loja, servidor, el, reais, centavos, proposta, soFone } from './comum.js'; import { exemplo as fazExemplo, soma, noites, dataBr, total, hojeSP } from './agenda.js';
 const raiz = document.getElementById('painel'), K = 'painel:' + loja.loja, TAXA = 16; let chave = '', demo = false, D = null, aba = 'Reservas', aviso = '';
-const mem = { ler() { try { return localStorage.getItem(K); } catch { return null; } }, por(v) { try { v ? localStorage.setItem(K, v) : localStorage.removeItem(K); } catch { /* pede de novo na próxima */ } } };
+const mem = { ler() { try { return sessionStorage.getItem(K); } catch { return null; } }, por(v) { try { v ? sessionStorage.setItem(K, v) : sessionStorage.removeItem(K); } catch { /* pede de novo na próxima */ } } };
 const vindo = new URLSearchParams(location.hash.slice(1)).get('acesso'); if (location.hash) history.replaceState(null, '', location.pathname);
 const chama = (f, x) => servidor(f, { p_loja: loja.loja, p_chave: chave, ...x }), nomeQ = s => D.quartos.find(q => q.slug === s)?.nome || s, periodo = e => `${dataBr(e.chegada, { day: '2-digit', month: 'short' })} a ${dataBr(e.saida, { day: '2-digit', month: 'short', year: 'numeric' })}`.replace(/\./g, ''), din = c => (c / 100).toFixed(2).replace('.', ',');
 function comecaDemo() {
