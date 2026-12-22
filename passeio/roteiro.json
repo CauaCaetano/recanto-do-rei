@@ -1,0 +1,222 @@
+{
+ "comeco": "quarto",
+ "lugares": {
+  "jardim": {
+   "nome": "Lá fora",
+   "lente": 70,
+   "y": 0,
+   "p": 0,
+   "f": 20,
+   "saidas": [
+    {
+     "para": "quarto",
+     "y": 4,
+     "p": 3,
+     "texto": "Entrar no chalé"
+    }
+   ]
+  },
+  "quarto": {
+   "nome": "Quarto",
+   "y": 35,
+   "p": 8,
+   "f": 38,
+   "saidas": [
+    {
+     "para": "varanda",
+     "y": 38,
+     "p": 9
+    },
+    {
+     "para": "banheira",
+     "y": 73,
+     "p": 11
+    },
+    {
+     "para": "janela",
+     "y": 62,
+     "p": 33
+    },
+    {
+     "para": "quarto-tv",
+     "y": 112,
+     "p": 32
+    },
+    {
+     "para": "jardim",
+     "y": -162,
+     "p": 14,
+     "texto": "Sair"
+    }
+   ]
+  },
+  "quarto-tv": {
+   "nome": "Lareira e TV",
+   "lente": 86,
+   "y": 0,
+   "p": 4,
+   "f": 32,
+   "saidas": [
+    {
+     "para": "banheira",
+     "y": -10,
+     "p": -7
+    },
+    {
+     "para": "varanda",
+     "y": -27,
+     "p": -18
+    },
+    {
+     "para": "quarto",
+     "y": 8,
+     "p": 24,
+     "texto": "Voltar ao quarto"
+    }
+   ]
+  },
+  "janela": {
+   "nome": "Perto da janela",
+   "lente": 87,
+   "y": 0,
+   "p": 5,
+   "f": 32,
+   "saidas": [
+    {
+     "para": "quarto",
+     "y": -20,
+     "p": 21,
+     "texto": "Andar até o quarto"
+    },
+    {
+     "para": "jardim",
+     "y": -13,
+     "p": -5,
+     "texto": "Sair"
+    }
+   ]
+  },
+  "banheira": {
+   "nome": "Banheira",
+   "lente": 75,
+   "y": 0,
+   "p": 6,
+   "f": 30,
+   "saidas": [
+    {
+     "para": "banheira-sol",
+     "y": 4,
+     "p": 17,
+     "texto": "Chegar perto"
+    },
+    {
+     "para": "varanda",
+     "y": -26,
+     "p": 2
+    },
+    {
+     "para": "quarto",
+     "y": -14,
+     "p": 22,
+     "texto": "Voltar ao quarto"
+    },
+    {
+     "para": "banheiro",
+     "y": 20,
+     "p": 22
+    }
+   ]
+  },
+  "banheira-sol": {
+   "nome": "Pôr do sol",
+   "lente": 86,
+   "y": 0,
+   "p": 0,
+   "f": 32,
+   "saidas": [
+    {
+     "para": "varanda",
+     "y": -30,
+     "p": 5
+    },
+    {
+     "para": "banheira",
+     "y": 18,
+     "p": 18,
+     "texto": "Voltar"
+    }
+   ]
+  },
+  "varanda": {
+   "nome": "Varanda",
+   "lente": 84,
+   "y": 0,
+   "p": 8,
+   "f": 32,
+   "saidas": [
+    {
+     "para": "cadeiras",
+     "y": -26,
+     "p": 12,
+     "texto": "Ver o vale"
+    },
+    {
+     "para": "quarto",
+     "y": 22,
+     "p": 20,
+     "texto": "Entrar no quarto"
+    }
+   ]
+  },
+  "cadeiras": {
+   "nome": "Vista",
+   "lente": 78,
+   "y": 0,
+   "p": 4,
+   "f": 30,
+   "saidas": [
+    {
+     "para": "varanda",
+     "y": 18,
+     "p": 18,
+     "texto": "Voltar à mesa"
+    }
+   ]
+  },
+  "banheiro": {
+   "nome": "Banheiro",
+   "lente": 84,
+   "y": 0,
+   "p": 10,
+   "f": 32,
+   "saidas": [
+    {
+     "para": "banheiro-pia",
+     "y": 14,
+     "p": 22,
+     "texto": "Virar para a porta"
+    }
+   ]
+  },
+  "banheiro-pia": {
+   "nome": "Pia e vista",
+   "lente": 71,
+   "y": 0,
+   "p": 0,
+   "f": 28,
+   "saidas": [
+    {
+     "para": "banheira",
+     "y": -20,
+     "p": 1
+    },
+    {
+     "para": "banheiro",
+     "y": 10,
+     "p": 17,
+     "texto": "Voltar"
+    }
+   ]
+  }
+ }
+}
