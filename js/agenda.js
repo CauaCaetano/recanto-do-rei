@@ -7,8 +7,8 @@ export const hojeSP = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Americ
 /** Dias ocupados de mentira, só na proposta: alguns fins de semana e meios de semana a partir de hoje. */
 export function exemplo() {
   const hoje = hojeSP(), sexta = soma(hoje, (5 - semana(hoje) + 7) % 7), f = (s, a = 0, n = 2) => [soma(sexta, s * 7 + a), soma(sexta, s * 7 + a + n)];
-  const o = { girassol: [f(0), f(1, 0, 3), f(2), f(4), f(5, 4), f(7), f(10, 0, 3)], lirio: [f(0, 0, 3), f(1), f(3), f(3, 4), f(6), f(8)] };
-  return { ok: true, exemplo: true, vende: true, hoje, ...EXEMPLO, quartos: EXEMPLO.quartos.map(q => ({ ...q, ocupado: o[q.slug] || [] })) };
+  const o = { 0: [f(0), f(1, 0, 3), f(2), f(4), f(5, 4), f(7), f(10, 0, 3)], 1: [f(0, 0, 3), f(1), f(3), f(3, 4), f(6), f(8)] };
+  return { ok: true, exemplo: true, vende: true, hoje, ...EXEMPLO, quartos: EXEMPLO.quartos.map((q, i) => ({ ...q, ocupado: o[i] || [] })) };
 }
 export async function agenda() {
   if (proposta) return exemplo();
